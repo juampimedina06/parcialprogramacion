@@ -1,0 +1,3 @@
+﻿using parcialprogramacion;
+
+Parcial.Ejercicios();
